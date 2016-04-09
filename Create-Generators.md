@@ -33,6 +33,9 @@ Finally, the fourth field is where you define the output default file name.  Thi
 For example, for our block, just set the output name to the block's unlocalized name:
 `%%Block Name%%.json`
 
+This is what mine looks like at this stage:
+![My Program View.](http://i.imgur.com/N8LVDYj.png)
+
 Click `Create Generator`, then you're done!  Upload it to DropBox or MediaFire and give the download away on the forum post or somewhere else!
 
 Make sure to tell them how to install the generators or send a link to the Wiki!
