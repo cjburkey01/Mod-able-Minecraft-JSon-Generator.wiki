@@ -2,7 +2,7 @@
 
 ## This wiki will guide you through installing generators, including your first generator.
 
-You can download the basic item generator [HERE](http://cjburkey.com/download/?file=simpleitem&end=gen){:target="_blank"}
+You can download the basic item generator <a href="http://cjburkey.com/download/?file=simpleitem&end=gen" target="_blank">HERE</a>
 
 Once you have you generator file downloaded, make sure it ends with `.gen`, if it doesn't, but ends in `.zip` or some other compressed file, extract it.
 
