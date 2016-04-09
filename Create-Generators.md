@@ -39,3 +39,6 @@ This is what mine looks like at this stage:
 Click `Create Generator`, then you're done!  Upload it to DropBox or MediaFire and give the download away on the forum post or somewhere else!
 
 Make sure to tell them how to install the generators or send a link to the Wiki!
+
+This is what the main program looks like after installing our generator:
+![My Program View.](http://i.imgur.com/NO4mECb.png)
