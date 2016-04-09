@@ -34,7 +34,7 @@ For example, for our block, just set the output name to the block's unlocalized 
 `%%Block Name%%.json`
 
 This is what mine looks like at this stage:
-![My Program View.](http://i.imgur.com/N8LVDYj.png)
+![My Program View.](http://i.imgur.com/lkz6mst.png)
 
 Click `Create Generator`, then you're done!  Upload it to DropBox or MediaFire and give the download away on the forum post or somewhere else!
 
